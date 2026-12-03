@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>transition</title>
+    <style>
+     .box{
+        width: 300px;
+        background-color: rgb(7, 19, 250);
+        transition: linear;
+         transition-duration: 2s;
+         transition-delay: 1s;
+        transition-timing-function: ease-in-out; 
+        transition-property: transform;
+
+     }
+     .box:hover{
+        background-color: brown;
+       width: 200px;
+       transform: translate(100px,50px);
+     } 
+     .loading_circle{
+         background-color: rgba(169, 174, 174, 0);
+         height: 200px;
+         width: 200px;
+         border: 20px solid black;
+         border-top: 20px solid red;
+         border-radius: 50%;
+         animation: spin 1s linear infinite;
+     }  
+     @keyframes spin {
+         to {transform: rotate(360deg);}
+
+     }
+     
+     .trafficlight{
+          height: 300px;
+          width: 100px;
+          background-color: black;
+          border-radius: 20%;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+        flex-direction: column;
+          
+          
+          
+     }
+     .ritem{
+           background-color: grey;
+           height: 50px;
+           width: 50px;
+         margin: 5px;
+           border-radius: 50%;
+
+     }
+     .yitem{
+        background-color: grey;
+           height: 50px;
+           width: 50px;
+          margin: 10px;
+           border-radius: 50%;
+
+     }
+     .gitem{
+         background-color: gray;
+           height: 50px;
+           width: 50px;
+          margin: 10px;
+           border-radius: 50%;
+     }
+     .ritem:hover {
+                  background-color:red;
+     }
+     .yitem:hover{
+        background-color: yellow;
+     }
+     .gitem:hover{
+        background-color: green;
+     }
+    </style>
+</head>
+<body>
+    
+</body>
+<div class="box">
+    MOHJAAP
+    appu
+    r
+</div>
+<br>
+<br>
+<br>
+<div class="loading_circle">
+</div>
+<br>
+<br>
+<br>
+<div class="trafficlight">
+    <div class="ritem"></div>
+    <div class="yitem"></div>
+    <div class="gitem"></div>
+</div>
+</body>
+</html>
