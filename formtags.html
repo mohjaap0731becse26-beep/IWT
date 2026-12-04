@@ -1,0 +1,57 @@
+<html>
+    <head>
+        <title>Text input control</title>
+        <style>
+            label{
+                background-color: darkorange;
+            }
+        </style>
+    </head>
+    <body style="background-color: rgb(255, 0, 200);">
+        <h1>student login</h1>
+        <form action="/login-endpoint" method="post">
+            <fieldset style="background-color: aqua;">
+            <legend><mark style="background-color: rgb(248, 252, 7);"> Enter your details </mark></legend>
+           <label ><strong>First Name</strong></label>
+            <input type="text" name="first_name"/>
+            <br>
+            <br>
+            <label for="ln"><strong>Last Name</strong></label>
+            <input type="text" name="last_name" id="ln"/>
+
+            <br>
+            <br>
+           <label for="pwd"><strong>Password</strong></label>
+          <input type="password" name="password" id="pwd"/>
+            <br>
+            <br>
+            <select>
+                <option value="admin">adminstrator</option>
+                <option value="member">regular member</option>
+            </select>
+            <br>
+            <br>
+            <label>your passport photo</label>
+            <br>
+            <input type="file">
+            <br>
+            <br>
+            <button type="submit">login</button>
+            <br>
+            <br>
+            <label>choose your facilities</label>
+            <br>
+            <input type="checkbox" name="hostel" value="on"> hostel
+            <input type="checkbox" name="mess access" value="on"> mess access
+            <input type="checkbox" name="playground access" value="on"> playground access
+           <br>
+           <br>
+           <label>Choose your subject</label>
+           <br>
+           <input type="radio" name="subject" value="c++">c++
+           <input type="radio" name="subject" value="c#">c# 
+           <input type="radio" name="subject" value="java">java             
+        </fieldset>
+        </form>
+    </body>
+</html>
